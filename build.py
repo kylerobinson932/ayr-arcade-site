@@ -32,6 +32,7 @@ APPS = [
   ('glen-gallop', 'Glen Gallop', 'Coming soon', 'An old-school arcade horse race. Ride through the glens, dodge the mud, use your items and win the Bronze, Silver and Gold Cups against rival jockeys. Plays offline, no ads.'),
   ('red-thistle', 'Red Thistle', 'In development', 'Classic base-building strategy in the style of the 90s greats. Harvest ore, build your army and take down the Iron Pact across an 8-mission campaign and random skirmish maps. Fully offline, no raids, no timers, no ads.'),
   ('tally-up', 'Tally Up', 'In development', 'Simple money tracking for side hustles and home. Import your bank files, tag spending, see your bills and renewals, and know what to set aside for tax. Everything stays on your phone.'),
+  ('quote-sorted', 'Quote Sorted', 'In development', 'Quotes and invoices for trades and makers. Price a job or a handmade order properly, send a smart PDF quote, chase it, then invoice the deposit and the rest. No subscription, no account.'),
 ]
 
 cards = ''.join(f'''
@@ -80,11 +81,21 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ('How do I move to a new phone?', 'Use the backup option in More to save a backup file, then restore it on the new phone.'),
 ])}
 <a class="button" href="{mail('Tally Up')}">Email about Tally Up</a>
+
+<h2 id="quote-sorted">QUOTE SORTED</h2>
+{faq([
+ ('How is the price worked out?', 'For a job, materials are charged at your cost plus your markup, labour at your hourly rate, and any other charges as you enter them. For things you make, Quote Sorted adds up materials, packaging, machine time and your time, then sets a price that keeps your chosen margin after selling fees. You can always set your own price.'),
+ ('Are the Etsy and eBay fees right?', 'They are typical fees to get you close. Platforms change their fees, so check your own fees and use Your own fees if they differ.'),
+ ('How many quotes are free?', 'Your first three quotes are free. A one-off purchase unlocks unlimited quotes, your logo on PDFs and removes the Made with Quote Sorted line. There is no subscription, and quotes you have already made always stay open.'),
+ ('I bought the unlock on another device', 'Tap Restore purchase in More while signed in with the same Apple ID.'),
+ ('How do I move to a new phone?', 'Use Back up or restore in More to save a backup file, then restore it on the new phone.'),
+])}
+<a class="button" href="{mail('Quote Sorted')}">Email about Quote Sorted</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle and Tally Up.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up and Quote Sorted.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -114,6 +125,16 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Reminders for bills and renewals are scheduled on your device as local notifications.</li>
 <li>When you share an invoice, summary, spreadsheet or backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using "Delete everything and start again" in More, removes all of your records.</li></ul>
+
+<h2 id="quote-sorted">QUOTE SORTED</h2>
+<p>Quote Sorted does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your quotes, invoices, customers, price list and business details stay on your device.</li>
+<li>Customer details you enter are only used to make your quotes and invoices, and are not sent to us.</li>
+<li>Photo access is only used when you choose a logo.</li>
+<li>Reminders to chase quotes and overdue invoices are scheduled on your device as local notifications.</li>
+<li>When you share a quote, invoice, spreadsheet or backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
 <p>If this policy changes we will update this page and the date at the top.</p>
