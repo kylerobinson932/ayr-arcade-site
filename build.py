@@ -42,6 +42,7 @@ APPS = [
   ('job-diary', 'Job Diary', 'In development', "A job diary for trades. Every job from enquiry to final payment, multi-day bookings, quotes to chase, deposits, materials and who still owes you. No account, no ads."),
   ('subs-tracker', 'Subs Tracker', 'In development', "Every subscription and bill in one place, what they really cost a year, payments coming up and a reminder before each one, including free trials. No bank login, no account."),
   ('countdown', 'Countdown', 'In development', "Count down the days to holidays, birthdays, Christmas and the big day, with a home screen widget that ticks down on its own. Sleeps, weeks and working days too. No account, no ads."),
+  ('tartan-sort', 'Tartan Sort', 'In development', "A calm colour sort puzzle. Sort the tartan buttons, one colour to a bobbin. Hundreds of solver-checked levels and a new daily puzzle. No ads, no timers, no lives."),
 ]
 
 cards = ''.join(f'''
@@ -192,11 +193,20 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
 ])}
 <a class="button" href="{mail('Countdown')}">Email about Countdown</a>
+
+<h2 id="tartan-sort">TARTAN SORT</h2>
+{faq([
+ ("Can every level be solved?", "Yes. Every level is checked by a solver before you get it. If you get stuck, undo or add a spare bobbin."),
+ ("Is there a colour-blind mode?", "Yes. In Settings, turn on Symbols on buttons and each colour gets its own shape."),
+ ("What does Pro add?", "Every level is free. Tartan Sort Pro is a one-off purchase that adds hints, three spare bobbins a level and extra themes. There is no subscription."),
+ ("I bought Pro on another device", "Tap Settings, then Restore purchase, while signed in with the same Apple ID."),
+])}
+<a class="button" href="{mail('Tartan Sort')}">Email about Tartan Sort</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker and Countdown.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown and Tartan Sort.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -323,6 +333,13 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Reminders are scheduled on your device as local notifications.</li>
 <li>When you share a countdown or save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="tartan-sort">TARTAN SORT</h2>
+<p>Tartan Sort does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your progress, stars and settings stay on your device.</li>
+<li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
+<li>Deleting the app removes your progress.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
 <p>If this policy changes we will update this page and the date at the top.</p>
