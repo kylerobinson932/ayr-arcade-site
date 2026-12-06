@@ -45,6 +45,7 @@ APPS = [
   ('tartan-sort', 'Tartan Sort', 'In development', "A calm colour sort puzzle. Sort the tartan buttons, one colour to a bobbin. Hundreds of solver-checked levels and a new daily puzzle. No ads, no timers, no lives."),
   ('daily-arrows', 'Daily Arrows', 'In development', "A tap-away arrow puzzle. Send each arrow flying off the board in the right order. A new daily puzzle for everyone, endless levels, no ads, no timers, no lives."),
   ('wild-haggis', 'Wild Haggis', 'In development', "A one-tap retro platformer. Help Hamish the wild haggis hop, spin and wall-kick his way home across five Scottish levels. Medals, ghosts, a wardrobe of tartans. No ads, no lives."),
+  ('fitba-legends', 'Fitba Legends', 'In development', "Take a wee Scottish club from the Lowland League to the Premiership. Play every big moment: pass, shoot, save and win it on penalties. No card packs, no buying players."),
 ]
 
 cards = ''.join(f'''
@@ -222,11 +223,20 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("I bought the pass on another device", "Open the Highland Pass from the title screen and tap Restore, signed in with the same Apple ID."),
 ])}
 <a class="button" href="{mail('Wild Haggis')}">Email about Wild Haggis</a>
+
+<h2 id="fitba-legends">FITBA LEGENDS</h2>
+{faq([
+ ("How do I play a match?", "Each match is a run of big moments. Tap a team-mate to pass, swipe to shoot, and drag to make saves. Cup draws go to penalties."),
+ ("Can I pay to win?", "No. There's nothing to buy that helps you win. Training points come from playing."),
+ ("What does the Chairman's Pass add?", "Four extra kit colours and two extra badges. It's a one-off cosmetic purchase, never a subscription."),
+ ("I bought the pass on another device", "Open the Chairman's Pass from the first screen and tap Restore, signed in with the same Apple ID."),
+])}
+<a class="button" href="{mail('Fitba Legends')}">Email about Fitba Legends</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown, Tartan Sort, Daily Arrows and Wild Haggis.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown, Tartan Sort, Daily Arrows, Wild Haggis and Fitba Legends.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -375,6 +385,13 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Your progress, oats, outfits and best times stay on your device.</li>
 <li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
 <li>Deleting the app removes your progress.</li></ul>
+
+<h2 id="fitba-legends">FITBA LEGENDS</h2>
+<p>Fitba Legends does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your club, squad, results and trophies stay on your device.</li>
+<li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
+<li>Deleting the app removes your career.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
 <p>If this policy changes we will update this page and the date at the top.</p>
