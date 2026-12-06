@@ -38,6 +38,7 @@ APPS = [
   ('feed-and-nap', 'Feed &amp; Nap', 'In development', 'A calm baby log for UK parents. One-tap feeds, nappies and sleep, a feed timer that remembers which side is next, a dark night mode, and your baby\u2019s vaccinations and health visitor checks. No account, no ads.'),
   ('horse-care', 'Horse Care', 'In development', "Farrier, worming, jabs, dentist, vet and rides. Every horse's care in one place, with a gentle reminder when the next visit is due. No account, no ads."),
   ('farrier-diary', 'Farrier Diary', 'In development', "A simple booking diary for farriers. Visits by yard with a job for each horse, every horse's shoeing cycle tracked, who's due, who owes you, and text reminders. No account, no ads."),
+  ('pt-diary', 'PT Diary', 'In development', "A simple booking diary for personal trainers. Sessions with weekly repeats, packs that count down, check-ins for clients running low or gone quiet, progress and money owed. No account, no ads."),
 ]
 
 cards = ''.join(f'''
@@ -148,11 +149,21 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
 ])}
 <a class="button" href="{mail('Farrier Diary')}">Email about Farrier Diary</a>
+
+<h2 id="pt-diary">PT DIARY</h2>
+{faq([
+ ("How do packs work?", "Open a client and tap Sell a pack. Sessions booked from the pack count it down when they're done. Choose in More whether a no show uses a session."),
+ ("How do text reminders work?", "Tap Text reminder on a session and your Messages app opens with the reminder written out, ready to send. Change the wording in More, Reminder text."),
+ ("What does Pro add?", "PT Diary Pro is a one-off purchase that gives you unlimited clients, yearly money totals and lets you add sessions to the iPhone Calendar. The free version includes 6 clients. There is no subscription."),
+ ("I bought Pro on another device", "Tap Restore purchase in More while signed in with the same Apple ID."),
+ ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
+])}
+<a class="button" href="{mail('PT Diary')}">Email about PT Diary</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care and Farrier Diary.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary and PT Diary.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -234,6 +245,16 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <p>Farrier Diary does not collect any data. There is no account and no sign-in.</p>
 <ul>
 <li>Your customers, horses, visits and notes stay on your device.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>Text reminders open in your own Messages app and are only sent if you send them.</li>
+<li>Evening reminders are scheduled on your device as local notifications.</li>
+<li>When you export to your calendar or save a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="pt-diary">PT DIARY</h2>
+<p>PT Diary does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your clients, sessions, packs, check-ins and notes stay on your device.</li>
 <li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
 <li>Text reminders open in your own Messages app and are only sent if you send them.</li>
 <li>Evening reminders are scheduled on your device as local notifications.</li>
