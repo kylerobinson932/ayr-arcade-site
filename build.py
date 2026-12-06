@@ -41,6 +41,7 @@ APPS = [
   ('pt-diary', 'PT Diary', 'In development', "A simple booking diary for personal trainers. Sessions with weekly repeats, packs that count down, check-ins for clients running low or gone quiet, progress and money owed. No account, no ads."),
   ('job-diary', 'Job Diary', 'In development', "A job diary for trades. Every job from enquiry to final payment, multi-day bookings, quotes to chase, deposits, materials and who still owes you. No account, no ads."),
   ('subs-tracker', 'Subs Tracker', 'In development', "Every subscription and bill in one place, what they really cost a year, payments coming up and a reminder before each one, including free trials. No bank login, no account."),
+  ('countdown', 'Countdown', 'In development', "Count down the days to holidays, birthdays, Christmas and the big day, with a home screen widget that ticks down on its own. Sleeps, weeks and working days too. No account, no ads."),
 ]
 
 cards = ''.join(f'''
@@ -181,11 +182,21 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
 ])}
 <a class="button" href="{mail('Subs Tracker')}">Email about Subs Tracker</a>
+
+<h2 id="countdown">COUNTDOWN</h2>
+{faq([
+ ("How do I add the widget?", "Press and hold an empty space on your home screen, tap Edit then Add Widget, search for Countdown and pick a size. Open a countdown in the app and tap Show on my widget to choose which one it shows."),
+ ("Does the widget update by itself?", "Yes. It works out the days itself and ticks down every midnight, even if you don't open the app."),
+ ("What does Pro add?", "Countdown Pro is a one-off purchase that gives you unlimited countdowns and the medium and large widgets. The free version includes 3 countdowns and the small and lock screen widgets. There is no subscription."),
+ ("I bought Pro on another device", "Tap Restore purchase in More while signed in with the same Apple ID."),
+ ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
+])}
+<a class="button" href="{mail('Countdown')}">Email about Countdown</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary and Subs Tracker.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker and Countdown.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -301,6 +312,16 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
 <li>Reminders are scheduled on your device as local notifications.</li>
 <li>When you save a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="countdown">COUNTDOWN</h2>
+<p>Countdown does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your countdowns, dates and notes stay on your device.</li>
+<li>The home screen widget reads them from your device only.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>Reminders are scheduled on your device as local notifications.</li>
+<li>When you share a countdown or save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
