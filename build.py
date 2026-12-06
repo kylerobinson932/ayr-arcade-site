@@ -36,6 +36,7 @@ APPS = [
   ('brain-dump', 'Brain Dump', 'In development', 'A gentle to-do list for busy, ADHD-style brains. Empty your head, sort it later, then just do one thing with a focus timer and tiny steps. Missed tasks quietly move to today. No account, no ads.'),
   ('mileage-log', 'Mileage Log', 'In development', 'Log your business miles in seconds and see what you can claim at HMRC approved mileage rates. Regular trips in one tap, tax year totals and a spreadsheet for your accountant. No account, no tracking.'),
   ('feed-and-nap', 'Feed &amp; Nap', 'In development', 'A calm baby log for UK parents. One-tap feeds, nappies and sleep, a feed timer that remembers which side is next, a dark night mode, and your baby\u2019s vaccinations and health visitor checks. No account, no ads.'),
+  ('horse-care', 'Horse Care', 'In development', "Farrier, worming, jabs, dentist, vet and rides. Every horse's care in one place, with a gentle reminder when the next visit is due. No account, no ads."),
 ]
 
 cards = ''.join(f'''
@@ -125,11 +126,22 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ('How do I move to a new phone?', 'Use Back up or restore in More to save a backup file, then restore it on the new phone.'),
 ])}
 <a class="button" href="{mail('Mileage Log')}">Email about Mileage Log</a>
+
+<h2 id="horse-care">HORSE CARE</h2>
+{faq([
+ ("How does it know when things are due?", "When you log the farrier, a wormer, a jab, the dentist or a saddle check, Horse Care adds the usual gap to work out the next date. You can change how often each job is due in More, or set a different date on any record."),
+ ("My pony is barefoot", "Open the horse, tap Edit and turn off farrier reminders. You can still log trims."),
+ ("What does Pro add?", "Horse Care Pro is a one-off purchase that looks after every horse on the yard, shares a horse's full history and splits your costs by type and horse. The free version looks after one horse. There is no subscription."),
+ ("I bought Pro on another device", "Tap Restore purchase in More while signed in with the same Apple ID."),
+ ("Is this veterinary advice?", "No. Horse Care keeps track of what you've done. Always follow your vet on worming, vaccination and dental care."),
+ ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
+])}
+<a class="button" href="{mail('Horse Care')}">Email about Horse Care</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump and Mileage Log.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log and Horse Care.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -196,6 +208,15 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
 <li>The Friday reminder is scheduled on your device as a local notification.</li>
 <li>When you export a spreadsheet or save a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="horse-care">HORSE CARE</h2>
+<p>Horse Care does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your horses, records, costs and notes stay on your device.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>Reminders are scheduled on your device as local notifications.</li>
+<li>When you share a horse's history or save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
