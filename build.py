@@ -37,6 +37,7 @@ APPS = [
   ('mileage-log', 'Mileage Log', 'In development', 'Log your business miles in seconds and see what you can claim at HMRC approved mileage rates. Regular trips in one tap, tax year totals and a spreadsheet for your accountant. No account, no tracking.'),
   ('feed-and-nap', 'Feed &amp; Nap', 'In development', 'A calm baby log for UK parents. One-tap feeds, nappies and sleep, a feed timer that remembers which side is next, a dark night mode, and your baby\u2019s vaccinations and health visitor checks. No account, no ads.'),
   ('horse-care', 'Horse Care', 'In development', "Farrier, worming, jabs, dentist, vet and rides. Every horse's care in one place, with a gentle reminder when the next visit is due. No account, no ads."),
+  ('farrier-diary', 'Farrier Diary', 'In development', "A simple booking diary for farriers. Visits by yard with a job for each horse, every horse's shoeing cycle tracked, who's due, who owes you, and text reminders. No account, no ads."),
 ]
 
 cards = ''.join(f'''
@@ -137,11 +138,21 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
 ])}
 <a class="button" href="{mail('Horse Care')}">Email about Horse Care</a>
+
+<h2 id="farrier-diary">FARRIER DIARY</h2>
+{faq([
+ ("How does it know when a horse is due?", "When you mark a visit done, each horse's next date is its usual cycle after that visit. Set the cycle for each horse, or the usual one for everyone in More."),
+ ("How do text reminders work?", "Tap Text reminder on a visit and your Messages app opens with the reminder written out, ready to send. Change the wording in More, Reminder text."),
+ ("What does Pro add?", "Farrier Diary Pro is a one-off purchase that gives you unlimited customers and horses, yearly money totals and lets you add bookings to the iPhone Calendar. The free version includes 8 customers. There is no subscription."),
+ ("I bought Pro on another device", "Tap Restore purchase in More while signed in with the same Apple ID."),
+ ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
+])}
+<a class="button" href="{mail('Farrier Diary')}">Email about Farrier Diary</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log and Horse Care.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care and Farrier Diary.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -217,6 +228,16 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
 <li>Reminders are scheduled on your device as local notifications.</li>
 <li>When you share a horse's history or save a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="farrier-diary">FARRIER DIARY</h2>
+<p>Farrier Diary does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your customers, horses, visits and notes stay on your device.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>Text reminders open in your own Messages app and are only sent if you send them.</li>
+<li>Evening reminders are scheduled on your device as local notifications.</li>
+<li>When you export to your calendar or save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
