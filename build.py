@@ -33,6 +33,7 @@ APPS = [
   ('red-thistle', 'Red Thistle', 'In development', 'Classic base-building strategy in the style of the 90s greats. Harvest ore, build your army and take down the Iron Pact across an 8-mission campaign and random skirmish maps. Fully offline, no raids, no timers, no ads.'),
   ('tally-up', 'Tally Up', 'In development', 'Simple money tracking for side hustles and home. Import your bank files, tag spending, see your bills and renewals, and know what to set aside for tax. Everything stays on your phone.'),
   ('quote-sorted', 'Quote Sorted', 'In development', 'Quotes and invoices for trades and makers. Price a job or a handmade order properly, send a smart PDF quote, chase it, then invoice the deposit and the rest. No subscription, no account.'),
+  ('brain-dump', 'Brain Dump', 'In development', 'A gentle to-do list for busy, ADHD-style brains. Empty your head, sort it later, then just do one thing with a focus timer and tiny steps. Missed tasks quietly move to today. No account, no ads.'),
   ('feed-and-nap', 'Feed &amp; Nap', 'In development', 'A calm baby log for UK parents. One-tap feeds, nappies and sleep, a feed timer that remembers which side is next, a dark night mode, and your baby\u2019s vaccinations and health visitor checks. No account, no ads.'),
 ]
 
@@ -102,11 +103,21 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ('How do I move to a new phone?', 'Use Back up or restore in More to save a backup file, then restore it on the new phone.'),
 ])}
 <a class="button" href="{mail('Feed and Nap')}">Email about Feed &amp; Nap</a>
+
+<h2 id="brain-dump">BRAIN DUMP</h2>
+{faq([
+ ('What does Pro add?', 'Brain Dump Pro is a one-off purchase that gives you unlimited lists and all the colour themes. The free version includes 3 lists and everything else. There is no subscription.'),
+ ('I bought Pro on another device', 'Tap Restore purchase in More while signed in with the same Apple ID.'),
+ ('Why did my task move to today?', 'Anything you did not get to moves to today as carried over, so nothing gets lost and there is nothing overdue to feel bad about.'),
+ ('Is Brain Dump a medical app?', 'No. It is a planning tool for anyone whose brain works this way. It does not diagnose or treat any condition.'),
+ ('How do I move to a new phone?', 'Use Back up or restore in More to save a backup file, then restore it on the new phone.'),
+])}
+<a class="button" href="{mail('Brain Dump')}">Email about Brain Dump</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted and Feed &amp; Nap.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap and Brain Dump.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -155,6 +166,15 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Photo access is only used when you choose a photo of your baby.</li>
 <li>Feed and appointment reminders are scheduled on your device as local notifications.</li>
 <li>When you share a summary, a text update or a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="brain-dump">BRAIN DUMP</h2>
+<p>Brain Dump does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your tasks, lists, steps and notes stay on your device.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>Reminders and focus timers are scheduled on your device as local notifications.</li>
+<li>When you save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
