@@ -43,6 +43,7 @@ APPS = [
   ('subs-tracker', 'Subs Tracker', 'In development', "Every subscription and bill in one place, what they really cost a year, payments coming up and a reminder before each one, including free trials. No bank login, no account."),
   ('countdown', 'Countdown', 'In development', "Count down the days to holidays, birthdays, Christmas and the big day, with a home screen widget that ticks down on its own. Sleeps, weeks and working days too. No account, no ads."),
   ('tartan-sort', 'Tartan Sort', 'In development', "A calm colour sort puzzle. Sort the tartan buttons, one colour to a bobbin. Hundreds of solver-checked levels and a new daily puzzle. No ads, no timers, no lives."),
+  ('daily-arrows', 'Daily Arrows', 'In development', "A tap-away arrow puzzle. Send each arrow flying off the board in the right order. A new daily puzzle for everyone, endless levels, no ads, no timers, no lives."),
 ]
 
 cards = ''.join(f'''
@@ -202,11 +203,20 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("I bought Pro on another device", "Tap Settings, then Restore purchase, while signed in with the same Apple ID."),
 ])}
 <a class="button" href="{mail('Tartan Sort')}">Email about Tartan Sort</a>
+
+<h2 id="daily-arrows">DAILY ARROWS</h2>
+{faq([
+ ("Can every board be cleared?", "Yes. Every board is built so it can always be cleared. Bumps only cost you stars."),
+ ("Is the daily puzzle the same for everyone?", "Yes. Everyone gets the same puzzle each day, so you can share your result and compare."),
+ ("What does Pro add?", "All levels and the daily puzzle are free. Daily Arrows Pro is a one-off purchase that adds the last 60 days of daily puzzles, hints and extra themes. There is no subscription."),
+ ("I bought Pro on another device", "Tap Settings, then Restore purchase, while signed in with the same Apple ID."),
+])}
+<a class="button" href="{mail('Daily Arrows')}">Email about Daily Arrows</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown and Tartan Sort.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown, Tartan Sort and Daily Arrows.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -339,6 +349,14 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <ul>
 <li>Your progress, stars and settings stay on your device.</li>
 <li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
+<li>Deleting the app removes your progress.</li></ul>
+
+<h2 id="daily-arrows">DAILY ARROWS</h2>
+<p>Daily Arrows does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your progress, stars and streak stay on your device.</li>
+<li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
+<li>When you share a result, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app removes your progress.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
