@@ -39,6 +39,7 @@ APPS = [
   ('horse-care', 'Horse Care', 'In development', "Farrier, worming, jabs, dentist, vet and rides. Every horse's care in one place, with a gentle reminder when the next visit is due. No account, no ads."),
   ('farrier-diary', 'Farrier Diary', 'In development', "A simple booking diary for farriers. Visits by yard with a job for each horse, every horse's shoeing cycle tracked, who's due, who owes you, and text reminders. No account, no ads."),
   ('pt-diary', 'PT Diary', 'In development', "A simple booking diary for personal trainers. Sessions with weekly repeats, packs that count down, check-ins for clients running low or gone quiet, progress and money owed. No account, no ads."),
+  ('job-diary', 'Job Diary', 'In development', "A job diary for trades. Every job from enquiry to final payment, multi-day bookings, quotes to chase, deposits, materials and who still owes you. No account, no ads."),
 ]
 
 cards = ''.join(f'''
@@ -159,11 +160,21 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
 ])}
 <a class="button" href="{mail('PT Diary')}">Email about PT Diary</a>
+
+<h2 id="job-diary">JOB DIARY</h2>
+{faq([
+ ("How do I book a job over several days?", "When you book a job in, choose +1, +2 or +4 days. The same start time is booked on the following weekdays, skipping anything that clashes."),
+ ("Does it do quotes and invoices?", "Job Diary keeps track of jobs, bookings and payments. For proper quote and invoice documents, our sister app Quote Sorted does that."),
+ ("What does Pro add?", "Job Diary Pro is a one-off purchase that gives you unlimited open jobs, materials and profit for each job, yearly money totals and lets you add bookings to the iPhone Calendar. The free version includes 10 open jobs at a time. There is no subscription."),
+ ("I bought Pro on another device", "Tap Restore purchase in More while signed in with the same Apple ID."),
+ ("How do I move to a new phone?", "Use Back up or restore in More to save a backup file, then restore it on the new phone."),
+])}
+<a class="button" href="{mail('Job Diary')}">Email about Job Diary</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary and PT Diary.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary and Job Diary.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -257,6 +268,16 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Your clients, sessions, packs, check-ins and notes stay on your device.</li>
 <li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
 <li>Text reminders open in your own Messages app and are only sent if you send them.</li>
+<li>Evening reminders are scheduled on your device as local notifications.</li>
+<li>When you export to your calendar or save a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="job-diary">JOB DIARY</h2>
+<p>Job Diary does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your customers, jobs, bookings, payments and notes stay on your device.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>Texts open in your own Messages app and are only sent if you send them. Directions open in Apple Maps with the address you entered.</li>
 <li>Evening reminders are scheduled on your device as local notifications.</li>
 <li>When you export to your calendar or save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
