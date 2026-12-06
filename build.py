@@ -44,6 +44,7 @@ APPS = [
   ('countdown', 'Countdown', 'In development', "Count down the days to holidays, birthdays, Christmas and the big day, with a home screen widget that ticks down on its own. Sleeps, weeks and working days too. No account, no ads."),
   ('tartan-sort', 'Tartan Sort', 'In development', "A calm colour sort puzzle. Sort the tartan buttons, one colour to a bobbin. Hundreds of solver-checked levels and a new daily puzzle. No ads, no timers, no lives."),
   ('daily-arrows', 'Daily Arrows', 'In development', "A tap-away arrow puzzle. Send each arrow flying off the board in the right order. A new daily puzzle for everyone, endless levels, no ads, no timers, no lives."),
+  ('wild-haggis', 'Wild Haggis', 'In development', "A one-tap retro platformer. Help Hamish the wild haggis hop, spin and wall-kick his way home across five Scottish levels. Medals, ghosts, a wardrobe of tartans. No ads, no lives."),
 ]
 
 cards = ''.join(f'''
@@ -212,11 +213,20 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ("I bought Pro on another device", "Tap Settings, then Restore purchase, while signed in with the same Apple ID."),
 ])}
 <a class="button" href="{mail('Daily Arrows')}">Email about Daily Arrows</a>
+
+<h2 id="wild-haggis">WILD HAGGIS</h2>
+{faq([
+ ("How do I play?", "Tap to hop, hold to jump higher, and tap in the air to spin. Bounce off walls, bop the baddies and reach the flag."),
+ ("Do I have to buy anything?", "No. Every level is free, and you earn oats to spend in the wardrobe just by playing. The Highland Pass is an optional one-off thank you."),
+ ("What does the Highland Pass add?", "Four exclusive tartans for Hamish and double oats from every daily challenge. It's a one-off purchase, never a subscription."),
+ ("I bought the pass on another device", "Open the Highland Pass from the title screen and tap Restore, signed in with the same Apple ID."),
+])}
+<a class="button" href="{mail('Wild Haggis')}">Email about Wild Haggis</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown, Tartan Sort and Daily Arrows.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump, Mileage Log, Horse Care, Farrier Diary, PT Diary, Job Diary, Subs Tracker, Countdown, Tartan Sort, Daily Arrows and Wild Haggis.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -357,6 +367,13 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Your progress, stars and streak stay on your device.</li>
 <li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
 <li>When you share a result, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app removes your progress.</li></ul>
+
+<h2 id="wild-haggis">WILD HAGGIS</h2>
+<p>Wild Haggis does not collect any data. There is no account and no sign-in.</p>
+<ul>
+<li>Your progress, oats, outfits and best times stay on your device.</li>
+<li>There are no ads and no tracking, and nothing is sent to us or to anyone else.</li>
 <li>Deleting the app removes your progress.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
