@@ -34,6 +34,7 @@ APPS = [
   ('tally-up', 'Tally Up', 'In development', 'Simple money tracking for side hustles and home. Import your bank files, tag spending, see your bills and renewals, and know what to set aside for tax. Everything stays on your phone.'),
   ('quote-sorted', 'Quote Sorted', 'In development', 'Quotes and invoices for trades and makers. Price a job or a handmade order properly, send a smart PDF quote, chase it, then invoice the deposit and the rest. No subscription, no account.'),
   ('brain-dump', 'Brain Dump', 'In development', 'A gentle to-do list for busy, ADHD-style brains. Empty your head, sort it later, then just do one thing with a focus timer and tiny steps. Missed tasks quietly move to today. No account, no ads.'),
+  ('mileage-log', 'Mileage Log', 'In development', 'Log your business miles in seconds and see what you can claim at HMRC approved mileage rates. Regular trips in one tap, tax year totals and a spreadsheet for your accountant. No account, no tracking.'),
   ('feed-and-nap', 'Feed &amp; Nap', 'In development', 'A calm baby log for UK parents. One-tap feeds, nappies and sleep, a feed timer that remembers which side is next, a dark night mode, and your baby\u2019s vaccinations and health visitor checks. No account, no ads.'),
 ]
 
@@ -113,11 +114,22 @@ page('support.html', 'Support · Ayr Arcade', 'Help and support for Ayr Arcade a
  ('How do I move to a new phone?', 'Use Back up or restore in More to save a backup file, then restore it on the new phone.'),
 ])}
 <a class="button" href="{mail('Brain Dump')}">Email about Brain Dump</a>
+
+<h2 id="mileage-log">MILEAGE LOG</h2>
+{faq([
+ ('Which mileage rates does it use?', 'HMRC approved mileage rates. For the 2026-27 tax year that is 55p a mile for the first 10,000 business miles in a car or van, then 25p. Motorbikes are 24p and bicycles 20p. If HMRC changes the rates before the app is updated, you can set them yourself in More, Mileage rates.'),
+ ('Does it track my location?', 'No. Mileage Log never uses your location. You type in each trip, or log a saved regular trip with one tap.'),
+ ('What does Pro add?', 'Mileage Log Pro is a one-off purchase that gives you unlimited trips every tax year and spreadsheet export. The free version includes 25 business trips each tax year and everything else. There is no subscription.'),
+ ('I bought Pro on another device', 'Tap Restore purchase in More while signed in with the same Apple ID.'),
+ ('Is this tax advice?', 'No. Mileage Log keeps your records and works out the approved amount. If you are not sure what you can claim, check with an accountant or HMRC.'),
+ ('How do I move to a new phone?', 'Use Back up or restore in More to save a backup file, then restore it on the new phone.'),
+])}
+<a class="button" href="{mail('Mileage Log')}">Email about Mileage Log</a>
 </section>''')
 
 page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arcade apps and games.', f'''
 <section class="doc"><h1>PRIVACY POLICY</h1><p class="updated">Last updated {UPDATED}</p>
-<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap and Brain Dump.</p>
+<p>Ayr Arcade apps and games are made by Kyle Robinson, trading as Ayr Arcade, in Ayrshire, Scotland. This policy covers Glen Gallop, Red Thistle, Tally Up, Quote Sorted, Feed &amp; Nap, Brain Dump and Mileage Log.</p>
 <div class="card"><b>In short</b><ul>
 <li>We do not collect any personal data.</li>
 <li>No accounts, no sign-in, no advertising, no analytics and no tracking.</li>
@@ -175,6 +187,15 @@ page('privacy.html', 'Privacy policy · Ayr Arcade', 'Privacy policy for Ayr Arc
 <li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
 <li>Reminders and focus timers are scheduled on your device as local notifications.</li>
 <li>When you save a backup, it goes only where you send it, using your device's share sheet.</li>
+<li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
+
+<h2 id="mileage-log">MILEAGE LOG</h2>
+<p>Mileage Log does not collect any data. There is no account and no sign-in, and it never uses your location.</p>
+<ul>
+<li>Your trips, places and notes stay on your device.</li>
+<li>Nothing you add is sent to us or to anyone else, and none of it is used for advertising.</li>
+<li>The Friday reminder is scheduled on your device as a local notification.</li>
+<li>When you export a spreadsheet or save a backup, it goes only where you send it, using your device's share sheet.</li>
 <li>Deleting the app, or using Delete everything in More, removes all of your records.</li></ul>
 
 <h2 id="changes">CHANGES</h2>
